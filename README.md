@@ -2,7 +2,7 @@
 
 [![GitHub Profile](https://img.shields.io/badge/GitHub-navarojreddy48-181717?style=flat-square&logo=github)](https://github.com/navarojreddy48)
 [![LinkedIn Profile](https://img.shields.io/badge/LinkedIn-navarojreddy48-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/navarojreddy48)
-[![Portfolio Website](https://img.shields.io/badge/Website-Live%20Portfolio-4263EB?style=flat-square)](https://navaroj48.github.io/portfolio/)
+[![Portfolio Website](https://img.shields.io/badge/Website-Live%20Portfolio-4263EB?style=flat-square)](https://navarojreddy48.github.io/Portfolio/)
 
 Welcome to the source repository for the personal portfolio of **Pulasani Navaroj Reddy**, a Computer Science Engineering (AI & ML) student at MLR Institute of Technology, Hyderabad. 
 
